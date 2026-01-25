@@ -133,21 +133,6 @@ python run_scraper.py
 
 ---
 
-## 📸 Screenshots & Demo
-
-### Scraper in Action
-<!-- Placeholder for an animated GIF or Screenshot -->
-![Scraper Demo Placeholder](https://via.placeholder.com/800x400?text=Scraper+Execution+Demonstration+GIF)
-*Example: Playwright navigating the 5Paisa directory and scrolling through stock lists.*
-
-### Output Example
-| Company Name | Logo URL |
-| :--- | :--- |
-| Reliance Industries | https://img.5paisa.com/logos/RELIANCE.png |
-| HDFC Bank | https://img.5paisa.com/logos/HDFCBANK.png |
-
----
-
 ## 🤝 Contributing
 
 Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
